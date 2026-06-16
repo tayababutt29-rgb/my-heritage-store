@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+body {
+  background-color: #F0EDE6;
+  color: #2C2A29;
+  overflow-x: hidden;
+}
+
+/* Custom smooth text selection */
+::selection {
+  background-color: #d4d4d4;
+  color: #1c1b1a;
+}
